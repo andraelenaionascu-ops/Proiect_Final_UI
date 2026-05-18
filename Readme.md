@@ -27,3 +27,4 @@ Framework-ul acoperă următoarele funcționalități critice:
     * Editarea informațiilor de cont (modificarea numelui de profil din setări) prin trimiterea parametrilor structurați sub formă de `DataTable`.
 
 ---
+<img width="1603" height="842" alt="raport-cucumber" src="https://github.com/user-attachments/assets/e7cb93b4-a943-4779-af80-0a0c4f67bdc5" />
